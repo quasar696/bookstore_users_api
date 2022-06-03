@@ -12,7 +12,7 @@ const (
 	mysql_username = "root"
 	mysql_password = "12345"
 	mysql_host     = "127.0.0.1:3306"
-	mysql_schema   = "mysql"
+	mysql_schema   = "sys"
 )
 
 var (
